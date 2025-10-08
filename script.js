@@ -1,11 +1,11 @@
 // Ensure the script runs only after the DOM is fully loaded
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', function () {
     // Select the form and feedback division
     const form = document.getElementById('registration-form');
     const feedbackDiv = document.getElementById('form-feedback');
 
-    // Listen for form submission
-    form.addEventListener('submit', (event) => {
+    // Handle form submission
+    form.addEventListener('submit', function (event) {
         event.preventDefault(); // Prevent form from submitting
 
         // Retrieve and trim user inputs
